@@ -47,3 +47,5 @@ Form.prototype.rules = function () {
 
 module.exports = Form;
 ```
+
+There are two scenarios, `default and test`. The default scenario always calls, by default scenario is **insert**.   
