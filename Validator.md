@@ -3,12 +3,18 @@
 ### Available rules
 
 * boolean
-* date
+* date (available parameters)
+  1. format
 * email
-* length
-* match
+* length (available parameters)
+  1. min
+  2. max 
+* match (available parameters)
+  1. pattern
 * number
-* range
+* range (available parameters)
+  1. min
+  2.max
 * required
 
 
