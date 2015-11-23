@@ -48,4 +48,32 @@ Form.prototype.rules = function () {
 module.exports = Form;
 ```
 
-There are two scenarios, `default and test`. The default scenario always calls, by default scenario is **insert**.   
+There are two scenarios, `default and test`. The default scenario always calls, by default scenario is **insert**. You can send a scenario to a form like the second parameter, the first parameter is our data.
+
+```
+var form = new From({a:1, b:2}, 'test'); //data and scenario
+form.validate().then(function(){
+   // success 
+}).catch(function(err){
+   //err will be as array of errors
+});
+```
+
+Also you can dynamic extend your form:
+
+```
+Form.prototype.myRule = function (field, fieldParams, params, value) {
+    if (value!==2) {
+        return Q.resolve(new KNRuleException(field, KNErrorCodes.boolean, 'Custom error message'));
+    }
+    return Q.resolve();
+};
+```   
+Always need to return a promise and to register your rule need to put this array to rules:
+```
+{
+    rule: 'myRule',
+    fields: ['b'],
+    params:{} // it's the fieldParams
+}
+```
