@@ -39,7 +39,8 @@ Form.prototype.rules = function () {
         default: [
             {
                 rule: 'required',
-                fields: ['a', 'b']
+                fields: ['a', 'b'],
+                params:{} // for other rules
             }
         ],
         test: [
