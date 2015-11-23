@@ -84,3 +84,14 @@ Always need to return a promise and to register your rule need to put this array
     params:{} // it's the fieldParams
 }
 ```
+
+Also you can change message for each rule:
+```
+{
+    rule: 'number',
+    fields: ['b'],
+    params:{
+       message:'Test message'
+    } // it's the fieldParams
+}
+```
