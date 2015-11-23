@@ -14,7 +14,7 @@
 * number
 * range (available parameters)
   1. min
-  2.max
+  2. max
 * required
 
 
