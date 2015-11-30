@@ -71,7 +71,7 @@ Also you can dynamic extend your form:
 ```
 Form.prototype.myRule = function (field, fieldParams, params, value) {
     if (value!==2) {
-        return Q.resolve(new KNRuleException(field, 1111, 'Custom error message')); //field, error code and message
+        return Q.reject(new KNRuleException(field, 1111, 'Custom error message')); //field, error code and message
     }
     return Q.resolve();
 };
